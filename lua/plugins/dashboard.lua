@@ -14,10 +14,9 @@ return {
       -------------------------------------------------
       -- IMAGE TO ASCII (Windows Optimized)
       -------------------------------------------------
-      local image_path = "C:/Users/adon-user/Downloads/adam-and-machine.png"
-
+      local image_path = os.getenv("USERPROFILE") .. "/Downloads/adam-and-machine.png"
       local function get_ascii_image(path)
-        local cmd = 'ascii-image-converter "' .. path .. '" -b --width 180'
+        local cmd = 'ascii-image-converter "' .. path .. '" -b --width 140'
 
         local output = vim.fn.system(cmd)
 
